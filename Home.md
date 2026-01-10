@@ -1,1 +1,124 @@
-Welcome to the MCU-MPU wiki!
+# Microcontroladores y Microprocesadores
+
+**Academia Politécnica Militar - Verano 2026**
+
+Curso de arquitectura de computadores enfocado en la comprensión profunda de microprocesadores y microcontroladores, desde los fundamentos teóricos hasta la implementación práctica en plataformas modernas.
+
+---
+
+## Objetivos del Curso
+
+1. **Comprender** la arquitectura interna de microprocesadores y microcontroladores
+2. **Analizar** las diferencias entre arquitecturas Von-Neumann y Harvard
+3. **Comparar** paradigmas RISC vs CISC y su evolución histórica
+4. **Aplicar** conocimientos en plataformas embebidas modernas basadas en ARM
+
+---
+
+## Contenido
+
+### Fundamentos Teóricos
+
+| Módulo | Tema | Descripción |
+|--------|------|-------------|
+| 1 | [Lógica Digital](Logica-Digital) | Principios de lógica digital, familias lógicas |
+| 2 | [Arquitecturas CPU](Arquitecturas-CPU) | Von-Neumann vs Harvard, MCU vs MPU |
+| 3 | [Organización del Computador](Organizacion-Computador) | CPU, ALU, Registros, Unidad de Control |
+| 4 | [Sistemas de Memoria](Sistemas-Memoria) | Flip-flops, latches, memoria de programa y datos |
+| 5 | [Arquitectura de Buses](Arquitectura-Buses) | Bus de direcciones, datos y control |
+
+### Arquitecturas de Procesadores
+
+| Módulo | Tema | Descripción |
+|--------|------|-------------|
+| 6 | [RISC vs CISC](RISC-vs-CISC) | Comparación de paradigmas, evolución histórica |
+| 7 | [Intel Legacy](Intel-Legacy) | 8085, 8086/8088, evolución x86 |
+| 8 | [Arquitectura ARM](Arquitectura-ARM) | Cortex-M, Cortex-A, ecosistema ARM |
+
+### Plataformas Modernas
+
+| Plataforma | Arquitectura | Núcleo |
+|------------|--------------|--------|
+| [ESP32](ESP32-Xtensa) | Xtensa LX6/LX7 | Dual-core 240MHz |
+| [Raspberry Pi Pico](RPi-Pico-RP2040) | ARM Cortex-M0+ | Dual-core 133MHz |
+| [Orange Pi Zero 2](Orange-Pi-Zero2) | ARM Cortex-A53 | Quad-core 1.5GHz |
+
+### Laboratorios
+
+| Lab | Tema | Plataforma |
+|-----|------|------------|
+| [Lab 1](Lab-01-GPIO) | GPIO y control básico | Todas |
+| [Lab 2](Lab-02-PWM) | PWM y control de motores | ESP32, Pico |
+| [Lab 3](Lab-03-Sensores) | Interfaz con sensores | Todas |
+| [Lab 4](Lab-04-Comunicaciones) | UART, I2C, SPI | Todas |
+| [Lab 5](Lab-05-Proyecto) | Proyecto integrador | A elección |
+
+---
+
+## MCU vs MPU: Conceptos Fundamentales
+
+### Microcontrolador (MCU)
+Sistema completo en un chip que integra:
+- **CPU** - Unidad de procesamiento
+- **Memoria** - RAM y Flash integradas
+- **Periféricos** - GPIO, ADC, PWM, timers, UART, I2C, SPI
+
+```
+┌─────────────────────────────────────────┐
+│              MICROCONTROLADOR           │
+│  ┌─────┐  ┌─────┐  ┌──────────────┐    │
+│  │ CPU │  │ RAM │  │    Flash     │    │
+│  └──┬──┘  └──┬──┘  └──────┬───────┘    │
+│     └────────┴────────────┘            │
+│              Bus Interno               │
+│     ┌────────┴────────────┐            │
+│  ┌──┴──┐ ┌──┴──┐ ┌──┴──┐ ┌──┴──┐      │
+│  │GPIO │ │Timer│ │ ADC │ │UART │      │
+│  └─────┘ └─────┘ └─────┘ └─────┘      │
+└─────────────────────────────────────────┘
+```
+
+**Ejemplos**: ESP32, STM32, RP2040, ATmega328
+
+### Microprocesador (MPU)
+Solo la unidad de procesamiento, requiere componentes externos:
+
+```
+┌─────────────────────────────────────────────────────────────┐
+│                    SISTEMA CON MPU                          │
+│                                                             │
+│  ┌─────────┐    Bus Externo    ┌─────────┐  ┌─────────┐   │
+│  │   MPU   │◄──────────────────►│  RAM    │  │  ROM    │   │
+│  │  (CPU)  │                    │ Externa │  │ Externa │   │
+│  └────┬────┘                    └─────────┘  └─────────┘   │
+│       │                                                     │
+│       │         ┌──────────────────────────────────┐       │
+│       └─────────►│  Chipset / Controladores I/O   │       │
+│                 └──────────────────────────────────┘       │
+└─────────────────────────────────────────────────────────────┘
+```
+
+**Ejemplos**: Intel Core, AMD Ryzen, ARM Cortex-A (en SoCs como Orange Pi)
+
+---
+
+## Evaluación
+
+| Componente | Porcentaje |
+|------------|------------|
+| Examen Parcial 1 | 20% |
+| Examen Parcial 2 | 20% |
+| Proyecto Final | 60% |
+
+---
+
+## Recursos
+
+- [Componentes Electrónicos](Componentes)
+- [Herramientas de Desarrollo](Herramientas)
+- [Referencias y Bibliografía](Referencias)
+
+---
+
+**Instructor**: Academia Politécnica Militar
+**Período**: Verano 2026
