@@ -4,13 +4,20 @@
 
 ---
 
-### Fundamentos
+### Bases Matemáticas
+
+- [Sistemas Numéricos](Sistemas-Numericos)
+- [Álgebra de Boole](Algebra-Boole)
+- [Lógica Digital](Logica-Digital)
+
+---
+
+### Arquitectura
 
 - [Arquitecturas CPU](Arquitecturas-CPU)
 - [Organización Computador](Organizacion-Computador)
 - [Sistemas de Memoria](Sistemas-Memoria)
 - [Arquitectura de Buses](Arquitectura-Buses)
-- [Lógica Digital](Logica-Digital)
 
 ---
 

@@ -17,23 +17,30 @@ Curso de arquitectura de computadores enfocado en la comprensión profunda de mi
 
 ## Contenido
 
-### Fundamentos Teóricos
+### Bases Matemáticas y Digitales
 
 | Módulo | Tema | Descripción |
 |--------|------|-------------|
-| 1 | [Lógica Digital](Logica-Digital) | Principios de lógica digital, familias lógicas |
-| 2 | [Arquitecturas CPU](Arquitecturas-CPU) | Von-Neumann vs Harvard, MCU vs MPU |
-| 3 | [Organización del Computador](Organizacion-Computador) | CPU, ALU, Registros, Unidad de Control |
-| 4 | [Sistemas de Memoria](Sistemas-Memoria) | Flip-flops, latches, memoria de programa y datos |
-| 5 | [Arquitectura de Buses](Arquitectura-Buses) | Bus de direcciones, datos y control |
+| 1 | [Sistemas Numéricos](Sistemas-Numericos) | Binario, hexadecimal, aritmética binaria, complemento a 2 |
+| 2 | [Álgebra de Boole](Algebra-Boole) | Postulados, propiedades, leyes de De Morgan |
+| 3 | [Lógica Digital](Logica-Digital) | Compuertas lógicas, familias TTL/CMOS, tiempos |
+
+### Arquitectura del Computador
+
+| Módulo | Tema | Descripción |
+|--------|------|-------------|
+| 4 | [Arquitecturas CPU](Arquitecturas-CPU) | Von-Neumann vs Harvard, MCU vs MPU |
+| 5 | [Organización del Computador](Organizacion-Computador) | CPU, ALU, Registros, Unidad de Control |
+| 6 | [Sistemas de Memoria](Sistemas-Memoria) | Flip-flops, latches, memoria de programa y datos |
+| 7 | [Arquitectura de Buses](Arquitectura-Buses) | Bus de direcciones, datos y control |
 
 ### Arquitecturas de Procesadores
 
 | Módulo | Tema | Descripción |
 |--------|------|-------------|
-| 6 | [RISC vs CISC](RISC-vs-CISC) | Comparación de paradigmas, evolución histórica |
-| 7 | [Intel Legacy](Intel-Legacy) | 8085, 8086/8088, evolución x86 |
-| 8 | [Arquitectura ARM](Arquitectura-ARM) | Cortex-M, Cortex-A, ecosistema ARM |
+| 8 | [RISC vs CISC](RISC-vs-CISC) | Comparación de paradigmas, evolución histórica |
+| 9 | [Intel Legacy](Intel-Legacy) | 8085, 8086/8088, evolución x86 |
+| 10 | [Arquitectura ARM](Arquitectura-ARM) | Cortex-M, Cortex-A, ecosistema ARM |
 
 ### Plataformas Modernas
 
