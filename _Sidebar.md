@@ -10,6 +10,7 @@
 - [Organización Computador](Organizacion-Computador)
 - [Sistemas de Memoria](Sistemas-Memoria)
 - [Arquitectura de Buses](Arquitectura-Buses)
+- [Lógica Digital](Logica-Digital)
 
 ---
 
