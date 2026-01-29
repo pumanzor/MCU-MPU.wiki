@@ -48,7 +48,7 @@ Curso de arquitectura de computadores enfocado en la comprensión profunda de mi
 |------------|--------------|--------|
 | [ESP32](ESP32-Xtensa) | Xtensa LX6/LX7 | Dual-core 240MHz |
 | [Raspberry Pi Pico](RPi-Pico-RP2040) | ARM Cortex-M0+ | Dual-core 133MHz |
-| [Orange Pi Zero 2](Orange-Pi-Zero2) | ARM Cortex-A53 | Quad-core 1.5GHz |
+| [STM32F103C8T6](STM32F103C8T6) | ARM Cortex-M3 | 72MHz, 64KB Flash |
 
 ### Laboratorios
 
@@ -105,7 +105,7 @@ Solo la unidad de procesamiento, requiere componentes externos:
 └─────────────────────────────────────────────────────────────┘
 ```
 
-**Ejemplos**: Intel Core, AMD Ryzen, ARM Cortex-A (en SoCs como Orange Pi)
+**Ejemplos**: Intel Core, AMD Ryzen, ARM Cortex-A (en SoCs como Raspberry Pi 4)
 
 ---
 

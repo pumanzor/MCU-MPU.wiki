@@ -33,7 +33,7 @@
 
 - [ESP32 (Xtensa)](ESP32-Xtensa)
 - [RPi Pico (RP2040)](RPi-Pico-RP2040)
-- [Orange Pi Zero 2](Orange-Pi-Zero2)
+- [STM32F103C8T6](STM32F103C8T6)
 
 ---
 
