@@ -165,12 +165,12 @@ Un sistema con microcontrolador que resuelva un problema real de tu área de tra
 - Se requiere 80% de asistencia mínima
 
 ### Entregas
-- Las entregas tardías tienen descuento de nota
+- Trabajos fuera de plazo: **1 punto menos**
 - Problemas justificados se conversan con anticipación
 
 ### Trabajo en equipo
-- Los proyectos pueden ser individuales o en parejas
-- Ambos integrantes deben poder explicar todo el proyecto
+- Grupos de **3 o 4 integrantes** máximo
+- Todos los integrantes deben poder explicar el proyecto completo
 
 ---
 
