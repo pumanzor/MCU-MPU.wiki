@@ -45,34 +45,34 @@ Al finalizar el curso podrás:
 
 ### Semana 1: Fundamentos y Arquitectura (29 ene - 4 feb)
 
-| Tema | Horas | Descripción |
-|------|-------|-------------|
-| [Sistemas Numéricos](Sistemas-Numericos) | 2 | Binario, hexadecimal, conversiones |
-| [Álgebra de Boole](Algebra-Boole) | 2 | Operaciones AND, OR, NOT |
-| [Lógica Digital](Logica-Digital) | 2 | Compuertas lógicas básicas |
-| [Arquitecturas CPU](Arquitecturas-CPU) | 2 | Cómo funciona un procesador |
-| [Organización del Computador](Organizacion-Computador) | 2 | CPU, memoria, periféricos |
-| [RISC vs CISC](RISC-vs-CISC) | 2 | Tipos de procesadores |
-| **EXAMEN PARCIAL 1** | 2 | Fundamentos y arquitectura |
+| Tema | Descripción |
+|------|-------------|
+| [Sistemas Numéricos](Sistemas-Numericos) | Binario, hexadecimal, conversiones |
+| [Álgebra de Boole](Algebra-Boole) | Operaciones AND, OR, NOT |
+| [Lógica Digital](Logica-Digital) | Compuertas lógicas básicas |
+| [Arquitecturas CPU](Arquitecturas-CPU) | Cómo funciona un procesador |
+| [Organización del Computador](Organizacion-Computador) | CPU, memoria, periféricos |
+| [RISC vs CISC](RISC-vs-CISC) | Tipos de procesadores |
+| **EXAMEN PARCIAL 1** | Fundamentos y arquitectura |
 
 ### Semana 2: ARM y Laboratorios (5 - 10 feb)
 
-| Tema | Horas | Descripción |
-|------|-------|-------------|
-| [Arquitectura ARM](Arquitectura-ARM) | 2 | La arquitectura que usaremos |
-| [STM32F103C8T6](STM32F103C8T6) | 2 | Nuestro microcontrolador principal |
-| [Lab 1: GPIO](Lab-01-GPIO) | 2 | Encender LEDs, leer botones |
-| [Lab 2: PWM](Lab-02-PWM) | 2 | Control de brillo y motores |
-| [Lab 3: Sensores](Lab-03-Sensores) | 2 | Lectura de temperatura, luz, etc. |
-| [Lab 4: Comunicaciones](Lab-04-Comunicaciones) | 2 | Enviar datos entre dispositivos |
-| **EXAMEN PARCIAL 2** | 2 | ARM y laboratorios |
+| Tema | Descripción |
+|------|-------------|
+| [Arquitectura ARM](Arquitectura-ARM) | La arquitectura que usaremos |
+| [STM32F103C8T6](STM32F103C8T6) | Nuestro microcontrolador principal |
+| [Lab 1: GPIO](Lab-01-GPIO) | Encender LEDs, leer botones |
+| [Lab 2: PWM](Lab-02-PWM) | Control de brillo y motores |
+| [Lab 3: Sensores](Lab-03-Sensores) | Lectura de temperatura, luz, etc. |
+| [Lab 4: Comunicaciones](Lab-04-Comunicaciones) | Enviar datos entre dispositivos |
+| **EXAMEN PARCIAL 2** | ARM y laboratorios |
 
 ### Semana 3: Proyecto Final (11 - 13 feb)
 
-| Actividad | Horas | Descripción |
-|-----------|-------|-------------|
-| Desarrollo del proyecto | 4 | Trabajo guiado en laboratorio |
-| **Presentación final** | 2 | Demo y defensa del proyecto |
+| Actividad | Descripción |
+|-----------|-------------|
+| Desarrollo del proyecto | Trabajo guiado en laboratorio |
+| **Presentación final** | Demo y defensa del proyecto |
 
 ---
 
