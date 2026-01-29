@@ -208,7 +208,7 @@ char c = mensaje[0];
 |------------|--------------|-------|
 | [ESP32](ESP32-Xtensa) | Harvard Modificada | Cache unificada L1 |
 | [RP2040](RPi-Pico-RP2040) | Harvard (Cortex-M0+) | Buses AHB-Lite separados |
-| [Orange Pi](Orange-Pi-Zero2) | Von-Neumann (Cortex-A53) | Cache L1/L2 mitigan cuello botella |
+| [STM32F103](STM32F103C8T6) | Harvard (Cortex-M3) | Buses I-Code/D-Code separados |
 
 ---
 

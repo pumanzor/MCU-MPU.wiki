@@ -227,7 +227,7 @@ ARM moderno tiene instrucciones más complejas cuando beneficia:
 |------------|-----|------|-------|
 | ESP32 | Xtensa LX6 | RISC-like | Propietario Cadence, 2-way VLIW |
 | RP2040 | ARM Thumb-2 | RISC | Cortex-M0+, instrucciones 16/32-bit |
-| Orange Pi | ARM64 | RISC | Cortex-A53, ARMv8-A |
+| STM32F103 | ARM Thumb-2 | RISC | Cortex-M3, ARMv7-M |
 | (Intel ref) | x86-64 | CISC | Comparación histórica |
 
 ---

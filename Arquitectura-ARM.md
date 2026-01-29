@@ -27,7 +27,7 @@ Timeline ARM:
 2011  Cortex-A15   Big cores, alta performance
       │
 2012  Cortex-A53   ARMv8, 64-bit, eficiencia
-      │            └── Orange Pi Zero 2 usa este
+      │
       │
 2016  Cortex-A73   Mobile high-performance
       │
@@ -57,7 +57,7 @@ ARM divide sus procesadores en tres familias según aplicación:
 │  │  A72, A76, A78  │  • Cache L1/L2/L3                        │
 │  │  X1, X2, X3     │  • Virtualización                        │
 │  └────────┬────────┘  • GHz+ frecuencias                       │
-│           │           Ejemplo: Orange Pi Zero 2                │
+│           │           Ejemplo: Raspberry Pi 4, smartphones     │
 │           │                                                     │
 │  ┌────────▼────────┐                                           │
 │  │   CORTEX-R      │  Real-time Processors                     │
@@ -165,7 +165,7 @@ La familia más relevante para sistemas embebidos de bajo nivel.
 
 Para sistemas que ejecutan Linux u otros OS complejos.
 
-### Cortex-A53 (Orange Pi Zero 2)
+### Cortex-A53 (Referencia)
 
 ```
 ┌─────────────────────────────────────────────────────────────┐
@@ -308,7 +308,7 @@ El Nested Vectored Interrupt Controller es fundamental en Cortex-M:
 | Plataforma | Núcleo | Familia | Características |
 |------------|--------|---------|-----------------|
 | [RP2040](RPi-Pico-RP2040) | Cortex-M0+ | M | Dual-core, PIO |
-| [Orange Pi Zero 2](Orange-Pi-Zero2) | Cortex-A53 | A | Quad-core, Linux |
+| [STM32F103C8T6](STM32F103C8T6) | Cortex-M3 | M | 72MHz, bare-metal |
 | STM32F4 (ref) | Cortex-M4 | M | FPU, DSP |
 | nRF52 (ref) | Cortex-M4 | M | BLE integrado |
 

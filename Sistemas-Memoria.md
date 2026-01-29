@@ -139,7 +139,7 @@ Conjunto de flip-flops para almacenar múltiples bits.
 │  │ • Menor densidad       │  │ • Mayor densidad            │  │
 │  ├─────────────────────────┤  ├─────────────────────────────┤  │
 │  │ Uso: Cache, MCU RAM    │  │ Uso: RAM principal (DDR)   │  │
-│  │ ESP32: 520KB SRAM      │  │ Orange Pi: 1GB DDR3        │  │
+│  │ ESP32: 520KB SRAM      │  │ PC típico: 8-16GB DDR4     │  │
 │  │ RP2040: 264KB SRAM     │  │                             │  │
 │  └─────────────────────────┘  └─────────────────────────────┘  │
 └─────────────────────────────────────────────────────────────────┘
@@ -301,11 +301,11 @@ Solo en procesadores más potentes (Cortex-A, no en Cortex-M0+).
 │   Hit: Dato en cache → Rápido (~2-4 ciclos)                   │
 │   Miss: Ir a RAM → Lento (~100+ ciclos)                       │
 │                                                                 │
-│  Cortex-A53 (Orange Pi):                                       │
+│  Cortex-M3 (STM32F103):                                        │
 │  ┌─────────────────────────────────────────────────────────┐   │
-│  │  L1 I-Cache: 8-64KB por core                           │   │
-│  │  L1 D-Cache: 8-64KB por core                           │   │
-│  │  L2 Cache: hasta 2MB compartida                        │   │
+│  │  Sin cache interna                                      │   │
+│  │  Flash con prefetch buffer (64-bit)                    │   │
+│  │  Acceso zero-wait-state hasta 24MHz                    │   │
 │  └─────────────────────────────────────────────────────────┘   │
 │                                                                 │
 │  Cortex-M0+ (RP2040):                                         │

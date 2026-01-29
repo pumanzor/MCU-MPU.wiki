@@ -355,4 +355,4 @@ El Pico 2 usa **Cortex-M33** con TrustZone - más potente y seguro.
 
 ---
 
-[← ESP32](ESP32-Xtensa) | [Home](Home) | [Orange Pi Zero 2 →](Orange-Pi-Zero2)
+[← ESP32](ESP32-Xtensa) | [Home](Home) | [STM32F103C8T6 →](STM32F103C8T6)

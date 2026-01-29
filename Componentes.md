@@ -354,17 +354,16 @@ La base de toda electrónica:
 │  ├─────────────────────────────────────────────────────────┤   │
 │  │ ESP32       │  40mA    │    20mA       │   1200mA *    │   │
 │  │ RP2040      │  50mA    │    16mA       │    300mA      │   │
-│  │ Orange Pi   │   6mA    │     3mA       │     -         │   │
+│  │ STM32F103   │  25mA    │     8mA       │    150mA      │   │
 │  │ ATmega328   │  40mA    │    20mA       │    200mA      │   │
-│  │ STM32F1     │  25mA    │     8mA       │    150mA      │   │
 │  └─────────────────────────────────────────────────────────┘   │
 │                                                                 │
 │  * ESP32 1200mA es total del chip, no solo GPIO                │
 │                                                                 │
 │  IMPORTANTE:                                                    │
-│  • Orange Pi tiene GPIO de 3.3V MUY limitados (6mA max)        │
+│  • STM32F103 GPIOs son 5V tolerant (entrada)                   │
 │  • SIEMPRE usar transistor/MOSFET para cargas > 20mA           │
-│  • NO conectar LED directamente a GPIO de Orange Pi            │
+│  • Respetar límite de corriente total del chip                 │
 │                                                                 │
 └─────────────────────────────────────────────────────────────────┘
 ```
