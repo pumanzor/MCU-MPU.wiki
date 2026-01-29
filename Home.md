@@ -113,9 +113,11 @@ Solo la unidad de procesamiento, requiere componentes externos:
 
 | Componente | Porcentaje |
 |------------|------------|
-| Examen Parcial 1 | 20% |
-| Examen Parcial 2 | 20% |
-| Proyecto Final | 60% |
+| Examen Parcial 1 | 30% |
+| Examen Parcial 2 | 30% |
+| Proyecto Final | 40% |
+
+**[Ver Syllabus Completo](Syllabus)** - Calendario, rúbricas y requisitos del proyecto
 
 ---
 

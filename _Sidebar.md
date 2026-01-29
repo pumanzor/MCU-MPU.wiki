@@ -2,6 +2,8 @@
 
 **[Home](Home)**
 
+**[Syllabus](Syllabus)**
+
 ---
 
 ### Bases Matemáticas
