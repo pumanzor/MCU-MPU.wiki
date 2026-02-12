@@ -189,3 +189,5 @@ Un sistema con microcontrolador que resuelva un problema real de tu área de tra
 Verano 2026
 
 </div>
+
+[Rubrica Proyecto final](https://github.com/pumanzor/MCU-MPU/blob/main/files/rubrica_proyecto_final.pdf)
