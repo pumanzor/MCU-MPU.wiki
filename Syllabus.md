@@ -190,4 +190,4 @@ Verano 2026
 
 </div>
 
-[Rubrica Proyecto final](https://github.com/pumanzor/MCU-MPU/blob/main/files/rubrica_proyecto_final.pdf)
+[Rubrica Proyecto final](https://github.com/pumanzor/MCU-MPU/blob/main/files/rubrica_proyecto_final2.pdf)
